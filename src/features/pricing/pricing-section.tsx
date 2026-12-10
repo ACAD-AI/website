@@ -158,6 +158,14 @@ export function PricingSection() {
                     className: "mt-8",
                   })}
                   href={content.ctaHref}
+                  rel={
+                    content.ctaHref.startsWith("http")
+                      ? "noreferrer"
+                      : undefined
+                  }
+                  target={
+                    content.ctaHref.startsWith("http") ? "_blank" : undefined
+                  }
                 >
                   {content.ctaLabel}
                   <ArrowUpRight className="size-4" />

@@ -15,3 +15,5 @@ export const CALENDAR_URL = "https://calendar.app.google/MkkGLysHBcHBFp8TA";
 export const STUDENT_COMMUNITY_URL =
   "https://chat.whatsapp.com/J8nwVNVkZK3Jw1521hhAjs";
 export const CONTACT_URL = "/company/contact";
+// Schools register, pick a plan and pay on the enterprise app.
+export const SCHOOLS_SIGNUP_URL = "https://schools.acadai.co/signup";

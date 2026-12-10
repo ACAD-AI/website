@@ -1,4 +1,4 @@
-import { ONBOARDING_URL } from "@/shared/config/site";
+import { ONBOARDING_URL, SCHOOLS_SIGNUP_URL } from "@/shared/config/site";
 
 import type { PricingAudience, PricingAudienceContent } from "./pricing-types";
 
@@ -64,8 +64,8 @@ export const pricingContent: Record<PricingAudience, PricingAudienceContent> = {
   },
   institutions: {
     audience: "institutions",
-    ctaHref: "/company/contact",
-    ctaLabel: "Contact Sales",
+    ctaHref: SCHOOLS_SIGNUP_URL,
+    ctaLabel: "Get started",
     description:
       "Get free pilot usage for one semester and a custom quote based on your school size.",
     title: "For Schools & Institutions",
